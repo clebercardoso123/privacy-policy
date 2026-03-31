@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — carousel-agent</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      max-width: 720px;
+      margin: 60px auto;
+      padding: 0 24px;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 4px; }
+    h2 { font-size: 1.1rem; margin-top: 2rem; }
+    p, li { font-size: 0.97rem; color: #333; }
+    .meta { color: #888; font-size: 0.85rem; margin-bottom: 2.5rem; }
+    a { color: #0a66c2; }
+  </style>
+</head>
+<body>
+
+  <h1>Política de Privacidade</h1>
+  <p class="meta">Última atualização: 31 de março de 2026</p>
+
+  <p>
+    Esta política descreve como o <strong>carousel-agent</strong> coleta, usa e protege
+    as informações quando você autoriza o aplicativo a publicar conteúdo em seu perfil do LinkedIn.
+  </p>
+
+  <h2>1. Informações coletadas</h2>
+  <p>O aplicativo acessa apenas os dados estritamente necessários para a publicação:</p>
+  <ul>
+    <li>Identificador do perfil LinkedIn (ID numérico)</li>
+    <li>Nome e e-mail do titular da conta (via escopo <code>openid/profile</code>)</li>
+    <li>Token de acesso OAuth fornecido pelo próprio usuário</li>
+  </ul>
+
+  <h2>2. Como os dados são usados</h2>
+  <p>Os dados coletados são usados exclusivamente para:</p>
+  <ul>
+    <li>Autenticar o usuário na API do LinkedIn</li>
+    <li>Publicar posts de imagem + texto no perfil do usuário autorizado</li>
+  </ul>
+  <p>Nenhum dado é compartilhado com terceiros, armazenado em servidores externos ou usado para fins analíticos.</p>
+
+  <h2>3. Armazenamento</h2>
+  <p>
+    O token de acesso é armazenado localmente em um arquivo <code>.env</code> na máquina do próprio usuário.
+    O aplicativo não possui servidor próprio e não transmite credenciais para nenhum sistema externo além da API oficial do LinkedIn.
+  </p>
+
+  <h2>4. Retenção e revogação</h2>
+  <p>
+    Você pode revogar o acesso do aplicativo a qualquer momento em
+    <a href="https://www.linkedin.com/psettings/permitted-services" target="_blank">
+      linkedin.com/psettings/permitted-services
+    </a>.
+    Após a revogação, o token local fica inativo e nenhuma publicação adicional é possível.
+  </p>
+
+  <h2>5. Segurança</h2>
+  <p>
+    O aplicativo é executado localmente pelo próprio usuário. Não há infraestrutura de nuvem envolvida.
+    A segurança do token depende das práticas do usuário em relação ao arquivo <code>.env</code>
+    (não compartilhar, não versionar em repositórios públicos).
+  </p>
+
+  <h2>6. Menores de idade</h2>
+  <p>Este aplicativo não é destinado a menores de 18 anos e não coleta dados de menores.</p>
+
+  <h2>7. Contato</h2>
+  <p>
+    Dúvidas sobre esta política podem ser enviadas para o responsável pelo aplicativo
+    através do LinkedIn ou pelo repositório do projeto.
+  </p>
+
+</body>
+</html>
